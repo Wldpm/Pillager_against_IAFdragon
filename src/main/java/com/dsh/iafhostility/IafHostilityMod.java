@@ -10,5 +10,7 @@ import net.neoforged.fml.common.Mod;
 public final class IafHostilityMod {
 
     public IafHostilityMod() {
+        // 仅在 Carry On 存在时才注册搬运拦截（未安装时不触碰相关类）
+        CarryOnCompat.registerIfPresent();
     }
 }

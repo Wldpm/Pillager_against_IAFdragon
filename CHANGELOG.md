@@ -6,6 +6,25 @@
 
 ---
 
+## [1.1.0] — 2026-12-19
+
+### 变更
+
+- **改名**：模组名 / modId 从 `pillager_against_IAFdragon` / `iaf_illager_hostility`
+  改为 **IAF_Edition** / `iaf_edition`；显示名 **IAF Edition**。
+  - Java 包名仍保留 `com.dsh.iafhostility`（自改模组标识，不改）
+  - jar 文件名：`[冰与火：改造] IAF_Edition-neoforge-1.21.1-1.1.0.jar`
+  - 存档内的去重标记仍沿用旧字符串 `iaf_illager_hostility`，旧存档不会重复注入 AI
+- **新增**：禁止 Carry On（搬运）搬运任何冰与火之歌（namespace `iceandfire`）的生物
+  - 监听 `EntityPickupEvent`，目标实体的命名空间为 `iceandfire` 时取消搬运
+  - Carry On 为可选依赖：未安装时不注册监听，不影响模组加载
+  - 目的：避开带自定义碰撞箱 / 子层级交互 / 特殊 AI 的生物被搬运时的兼容性问题
+- **许可证改为 MITNC-1.0**（MIT + NO CLAUDE License，SPDX `LicenseRef-MITNC-1.0`，
+  出处 https://github.com/the-shop/mitnc）：MIT 风格条款，但排除 Anthropic, PBC 及其关联方；
+  jar 内附带 `LICENSE` 全文。
+
+---
+
 ## [1.0.1] — 2026-10-07
 
 ### 修复

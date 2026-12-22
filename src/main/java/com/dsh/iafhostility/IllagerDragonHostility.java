@@ -30,9 +30,13 @@ import net.neoforged.neoforge.event.entity.EntityJoinLevelEvent;
 @EventBusSubscriber(modid = IllagerDragonHostility.MODID)
 public final class IllagerDragonHostility {
 
-    public static final String MODID = "iaf_illager_hostility";
+    public static final String MODID = "iaf_edition";
 
-    /** 存档内的去重标记。 */
+    /**
+     * 存档内的去重标记。
+     * 刻意保留旧 modId 时期的字符串 {@code iaf_illager_hostility}，
+     * 这样旧存档里已经加过目标的灾厄村民不会被重复注入 Goal。
+     */
     private static final String MARK = "iaf_illager_hostility";
 
     /** 与原版灾厄村民「攻击村民 / 铁傀儡」同级的优先级（玩家更优先）。 */

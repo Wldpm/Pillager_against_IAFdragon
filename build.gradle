@@ -25,7 +25,7 @@ neoForge {
     }
 
     mods {
-        iaf_illager_hostility {
+        iaf_edition {
             sourceSet sourceSets.main
         }
     }
@@ -36,5 +36,5 @@ tasks.withType(JavaCompile).configureEach {
 }
 
 jar {
-    archiveBaseName = 'pillager_against_IAFdragon'
+    archiveBaseName = 'IAF_Edition'
 }

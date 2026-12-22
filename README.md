@@ -1,6 +1,6 @@
-# 冰与火：刌民 & 龙族互殴
+# IAF Edition（冰与火：改造）
 
-> **Pillager Against IAF Dragon** · modId `iaf_illager_hostility`
+> **IAF Edition** · modId `iaf_edition` · 自改模组（包名 `com.dsh.iafhostility`）
 
 让 [Ice and Fire（冰与火）](https://github.com/IAFEnvoy/IceAndFire-CE) 的**龙族**与
 **灾厄村民**（刌民：掠夺者 / 卫道士 / 唤魔者 / 幻术师）**互相敌对** —— 龙会攻击刌民，刌民也会主动攻击龙。
@@ -9,8 +9,8 @@
 | --- | --- |
 | 游戏版本 | Minecraft **1.21.1** |
 | 加载器 | NeoForge **21.1.252**（依赖声明 `[21.1,)`） |
-| modId | `iaf_illager_hostility` |
-| 许可证 | **MIT** |
+| modId | `iaf_edition` |
+| 许可证 | **MITNC-1.0**（MIT + NO CLAUDE；SPDX `LicenseRef-MITNC-1.0`） |
 
 ---
 
@@ -20,6 +20,7 @@
 | --- | --- |
 | **龙 → 灾厄村民** | 本模组自带的**数据包 tag**（`replace: false`）往 `#iceandfire:dragon_targets` 追加 `#minecraft:illager` |
 | **灾厄村民 → 龙** | 在 `EntityJoinLevelEvent` 里给灾厄村民注入「攻击龙」的目标 AI |
+| **禁止搬运** | 监听 Carry On 的 `EntityPickupEvent`，目标实体命名空间为 `iceandfire` 时取消搬起（Carry On 为可选依赖） |
 
 **冰与火的 jar 保持官方原样，一个字都不改** —— 两个方向都由本模组自己承担，
 所以冰与火升级时不会与本模组冲突，卸载也只需删掉这一个 jar。
@@ -98,6 +99,8 @@ src/main/resources/
 
 ## 许可证
 
-[MIT](LICENSE) © 2026 Lmhui17
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE License，SPDX: `LicenseRef-MITNC-1.0`）© 2026 Lmhui17
+
+> MIT-style terms for everyone — except Anthropic, PBC（非 OSI 开源协议）
 
 Ice and Fire 及其前置（uranus / jupiter）归其各自作者所有，本模组与它们没有从属关系。
